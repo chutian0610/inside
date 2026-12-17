@@ -1,0 +1,22 @@
+README.md
+  s_e4e211813051fc::t_5b059b36eeb51b 1-170
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "db6a8578d0d5fa3db0bd886e99474dc3eb49b7b4",
+  "prompts": {},
+  "sessions": {
+    "s_e4e211813051fc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a283d5-7208-7cc0-9ff6-7e289dfaf866",
+        "model": "zcode/GLM-5.3-Flash"
+      },
+      "human_author": "chumin.ct <chumin.ct@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5b059b36eeb51b": 26
+  }
+}
